@@ -33,6 +33,14 @@ main{max-width:440px;margin-inline:auto;display:flex;flex-direction:column;gap:1
 .when b{color:#5e1410}
 .door{font:600 13px/1.4 "Readex Pro",sans-serif;color:#8a3a1c}
 a{color:inherit;text-decoration:none}
+.tix{display:flex;flex-direction:column;gap:10px}
+.tix h2{margin:0 0 2px}
+.tk{direction:ltr;display:flex;align-items:center;gap:12px;padding:12px;border-radius:20px;background:var(--card);border:2px solid var(--gold);box-shadow:0 6px 16px rgba(40,6,4,.22);transition:transform .15s}
+.pr{flex:none;direction:ltr;min-width:76px;text-align:center;padding:10px 8px;border-radius:12px;background:#7b1e16;color:#fbeed6;font:900 22px/1 Merriweather,serif}
+.tw{flex:1;display:flex;flex-direction:column;gap:1px;direction:ltr;text-align:left;font-size:14px;color:var(--soft)}
+.tw b{font:700 17px/1.3 "Readex Pro",sans-serif;color:var(--red)}
+.tw [dir=rtl]{text-align:left}
+.bk{flex:none;font:600 14px/1 "Readex Pro",sans-serif;padding:11px 14px;border-radius:999px;background:#7b1e16;color:#fbeed6}
 .ticket{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:999px;
  background:#7b1e16;color:#fbeed6;font:700 18px/1.2 "Readex Pro",sans-serif;box-shadow:0 0 0 3px var(--gold),0 10px 24px rgba(40,6,4,.35);transition:transform .15s}
 .ticket small{font-weight:500;opacity:.85;font-size:14px}
@@ -56,7 +64,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 a:active{transform:scale(.98)}
 .foot{text-align:center;color:#fbeed6;font-size:14px;line-height:1.6}
 .foot a{text-decoration:underline;text-underline-offset:3px}
-@media(prefers-reduced-motion:reduce){.card,.ticket{transition:none}a:active{transform:none}}
+@media(prefers-reduced-motion:reduce){.card,.ticket,.tk{transition:none}a:active{transform:none}}
 </style>
 </head>
 <body>
@@ -89,7 +97,17 @@ a:active{transform:scale(.98)}
   </div>
  </section>
 
- <a class="ticket" href="https://luma.com/3tkfmxsi" target="_blank" rel="noopener">احجز تذكرتك · Tickets <small>50€</small></a>
+ <section class="tix" aria-label="Tickets">
+  <h2>احجز تذكرتك<span>Choose your ticket</span></h2>
+  <a class="tk" href="https://luma.com/3tkfmxsi" target="_blank" rel="noopener">
+   <span class="pr">€50</span>
+   <span class="tw"><b>Open buffet</b><span>Concert + mezze, snacks &amp; 1 drink</span><span dir="rtl">الحفلة + بوفيه مازة وسناكس ومشروب</span></span>
+   <span class="bk">Book</span></a>
+  <a class="tk" href="https://luma.com/3tkfmxsi" target="_blank" rel="noopener">
+   <span class="pr">€25</span>
+   <span class="tw"><b>Concert ticket</b><span>Concert only</span><span dir="rtl">الحفلة بس</span></span>
+   <span class="bk">Book</span></a>
+ </section>
 
  <h2>تابعونا على إنستغرام<span>Tap a card to follow</span></h2>
  <ul>
@@ -115,7 +133,7 @@ a:active{transform:scale(.98)}
    <span class="go">Follow</span></a></li>
  </ul>
 
- <p class="foot">Open buffet · snacks &amp; 1 drink included<br>
+ <p class="foot">
   <a href="https://maps.google.com/?q=Hobrechtstr.+47,+12047+Berlin" target="_blank" rel="noopener">Hobrechtstr. 47, 12047 Berlin</a></p>
 </main>
 </body>
